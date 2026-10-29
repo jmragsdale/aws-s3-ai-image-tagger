@@ -1,10 +1,53 @@
-![AWS](https://img.shields.io/badge/AWS-Lambda-orange?logo=amazon-aws)
-![Python](https://img.shields.io/badge/Python-3.9+-blue?logo=python)
-![Terraform](https://img.shields.io/badge/Terraform-IaC-purple?logo=terraform)
-![Bedrock](https://img.shields.io/badge/Amazon-Bedrock-orange)
-![License](https://img.shields.io/badge/License-MIT-green)
+<a id="aws-s3-ai-image-tagger"></a>
 
-# AWS S3 AI Image Tagger
+<a href="#setup-guide">
+<picture>
+  <source media="(max-width: 600px)" srcset="docs/assets/readme/header-mobile.png">
+  <img src="docs/assets/readme/header.png" width="1440" alt="AWS AI Image Tagger. An AWS serverless image-processing reference using S3, Lambda and Amazon Bedrock, with implementation and security notes.">
+</picture>
+</a>
+
+<p>
+  <a href="#setup-guide"><strong>Start here ↗</strong></a> &nbsp; / &nbsp;
+  <a href="lambda/app.py">Source</a> &nbsp; / &nbsp;
+  <a href="#project-guide">Project guide</a> &nbsp; / &nbsp;
+  <a href="https://github.com/jmragsdale">Profile</a>
+</p>
+
+An AWS serverless image-processing reference using S3, Lambda and Amazon Bedrock, with implementation and security notes.
+
+## Explore the project
+
+Open a card for source, examples or supporting documentation.
+
+<p>
+<a href="docs/images/aws_svg_diagram.svg">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/architecture-dark.png">
+  <img src="docs/assets/readme/architecture-light.png" width="360" alt="Follow the architecture. Review the components and the documented processing or access flow.">
+</picture>
+</a>
+<a href="lambda/app.py">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/source-dark.png">
+  <img src="docs/assets/readme/source-light.png" width="360" alt="Inspect image-processing code. Read the Lambda handler and its model-response handling.">
+</picture>
+</a>
+<a href="#setup-guide">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/setup-dark.png">
+  <img src="docs/assets/readme/setup-light.png" width="360" alt="Review the setup guide. Read prerequisites and setup steps before adapting the example.">
+</picture>
+</a>
+<a href="#security-guide">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/security-dark.png">
+  <img src="docs/assets/readme/security-light.png" width="360" alt="Read security notes. Review the storage, encryption and IAM considerations.">
+</picture>
+</a>
+</p>
+
+## Project guide
 
 Automatically generate AI-powered captions and tags for images uploaded to Amazon S3 using Amazon Bedrock's Claude multimodal model.
 
@@ -14,13 +57,26 @@ This serverless application monitors an S3 bucket for new images, analyzes them 
 
 ## Architecture
 
+<details>
+<summary>Architecture diagram</summary>
+
 <img src="docs/images/aws_svg_diagram.svg" alt="Architecture Diagram" width="800"/>
+
+</details>
 
 ## Process Flow
 
+<details>
+<summary>Architecture diagram</summary>
+
 <img src="docs/images/aws_flow_diagram.svg" alt="Process Flow" width="600"/>
 
+</details>
+
 ## Architecture
+
+<details>
+<summary>Architecture flow (text)</summary>
 
 ```
 ┌─────────────┐
@@ -56,6 +112,8 @@ This serverless application monitors an S3 bucket for new images, analyzes them 
 └─────────────────────────────────┘
 ```
 
+</details>
+
 ## Features
 
 - **Automated Image Analysis**: Automatically processes images uploaded to the `incoming/` folder
@@ -72,6 +130,8 @@ This serverless application monitors an S3 bucket for new images, analyzes them 
 - Python 3.9 or later
 - AWS CLI configured
 - Access to Amazon Bedrock (Claude model enabled in your region)
+
+<a id="setup-guide"></a>
 
 ## Setup
 
@@ -174,6 +234,8 @@ Costs are minimal for light usage:
 - **Amazon Bedrock**: Pay per request (varies by model, typically $0.003-0.015 per image)
 
 **Estimated cost for 100 images/month**: ~$1-2 USD
+
+<a id="security-guide"></a>
 
 ## Security Best Practices
 
@@ -283,3 +345,21 @@ MIT License - see LICENSE file for details
 
 - Powered by [Amazon Bedrock](https://aws.amazon.com/bedrock/) and Claude
 - Infrastructure managed with [Terraform](https://www.terraform.io/)
+
+<details>
+<summary>Project metadata</summary>
+
+![AWS](https://img.shields.io/badge/AWS-Lambda-orange?logo=amazon-aws)
+![Python](https://img.shields.io/badge/Python-3.9+-blue?logo=python)
+![Terraform](https://img.shields.io/badge/Terraform-IaC-purple?logo=terraform)
+![Bedrock](https://img.shields.io/badge/Amazon-Bedrock-orange)
+![License](https://img.shields.io/badge/License-MIT-green)
+
+</details>
+
+<details>
+<summary>README visual assets</summary>
+
+[Artwork sources and regeneration notes](docs/assets/readme/README.md).
+
+</details>

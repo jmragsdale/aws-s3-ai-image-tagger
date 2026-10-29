@@ -1,0 +1,77 @@
+{
+  "title": "AWS AI Image Tagger",
+  "titleFontSize": 86,
+  "mobileTitle": [
+    "AWS AI",
+    "image tagger"
+  ],
+  "eyebrow": "AI + SERVERLESS",
+  "tagline": "From image input to metadata.",
+  "mobileTagline": [
+    "From image input",
+    "to metadata."
+  ],
+  "description": [
+    "An S3-triggered Lambda reference using Amazon Bedrock.",
+    "Image-processing source, Terraform and setup notes."
+  ],
+  "mobileDescription": [
+    "S3-triggered Lambda with Amazon Bedrock.",
+    "Image-processing source and setup notes."
+  ],
+  "footerLeft": "PYTHON",
+  "footerMiddle": "AWS / S3 / BEDROCK",
+  "footerRight": "IMAGE / ANALYSIS / METADATA",
+  "diagram": [
+    "IMAGE",
+    "MODEL",
+    "TAGS"
+  ],
+  "summary": "An AWS serverless image-processing reference using S3, Lambda and Amazon Bedrock, with implementation and security notes.",
+  "cards": [
+    {
+      "slug": "architecture",
+      "category": "ARCHITECTURE",
+      "title": "Follow the architecture",
+      "lines": [
+        "Review the components and the",
+        "documented processing or access flow."
+      ],
+      "footer": "DESIGN / REFERENCE FLOW",
+      "href": "docs/images/aws_svg_diagram.svg"
+    },
+    {
+      "slug": "source",
+      "category": "IMPLEMENTATION",
+      "title": "Inspect image-processing code",
+      "lines": [
+        "Read the Lambda handler and",
+        "its model-response handling."
+      ],
+      "footer": "SOURCE / REFERENCE CODE",
+      "href": "lambda/app.py"
+    },
+    {
+      "slug": "setup",
+      "category": "GET STARTED",
+      "title": "Review the setup guide",
+      "lines": [
+        "Read prerequisites and setup steps",
+        "before adapting the example."
+      ],
+      "footer": "SETUP / CONFIGURATION",
+      "href": "#setup-guide"
+    },
+    {
+      "slug": "security",
+      "category": "SECURITY GUIDANCE",
+      "title": "Read security notes",
+      "lines": [
+        "Review the storage, encryption",
+        "and IAM considerations."
+      ],
+      "footer": "DESIGN / SECURITY NOTES",
+      "href": "#security-guide"
+    }
+  ]
+}
